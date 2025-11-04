@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541894248425",
+    "project_id": "citasd-15bb3",
+    "storage_bucket": "citasd-15bb3.firebasestorage.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541894248425:web:d7d3716f678f2552b72d78",
+        "android_client_info": {
+          "package_name": "com.example.turismo_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaDtnZ2cYpLGWj_Vfs_ySIicACwe8MyNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
